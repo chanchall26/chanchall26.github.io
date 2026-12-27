@@ -238,6 +238,8 @@ h1, h2, h3 { font-family: var(--head); margin: 0; letter-spacing: -.02em; line-h
 .contact-lede { color: rgba(255,255,255,.72); font-size: 1.125rem; max-width: 56ch; margin: 20px 0 28px; }
 .contact-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .loc { color: rgba(255,255,255,.5); font-size: .9375rem; margin: 28px 0 0; }
+.loc a { color: rgba(255,255,255,.75); text-decoration: underline; text-underline-offset: .18em; }
+.loc a:hover { color: #fff; }
 .foot { position: relative; z-index: 1; border-top: 1px solid rgba(255,255,255,.1); padding: 22px 0 30px; font-size: .875rem; color: rgba(255,255,255,.55); }
 .foot-row { display: flex; gap: 20px; flex-wrap: wrap; justify-content: space-between; }
 .foot p { margin: 0; }
